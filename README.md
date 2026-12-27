@@ -86,7 +86,7 @@ None needed. The app runs fully in the browser, and its sample data lives in `sr
 | Cart               | Dark mode               |
 | ------------------ | ----------------------- |
 | ![cart.png](https://github.com/Shra1eee/GreenNest/blob/8b66482534ab922e18e0055d506bb09b222bd35c/cart.png) | 
-  ![](docs/dark-mode.png) |
+  ![dark.mode.png](https://github.com/Shra1eee/GreenNest/blob/fb22c928beb46528bed296c2ac7c8011caf163d3/DarkModeSection.png) |
 
 ## Folder Structure
 
