@@ -80,7 +80,7 @@ None needed. The app runs fully in the browser, and its sample data lives in `sr
 
 | Home               | Shop               |
 | ------------------ | ------------------ |
-| ![](docs/home.png) | ![](docs/shop.png) |
+| ![home.page.png](https://github.com/Shra1eee/GreenNest/blob/d072ef3a4b622d3774f630558a07ac4f554ed594/home.png) | ![shop.png](docs/shop.png) |
 
 | Cart               | Dark mode               |
 | ------------------ | ----------------------- |
