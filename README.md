@@ -127,11 +127,6 @@ The site is deployed on Netlify from this repository.
 
 Some plant photos are from Wikimedia Commons (CC licenses).
 
-## Contributing
-
-Pull requests are welcome.
-For big changes, open an issue first.
-
 ## License
 
 This project is created for educational purposes only as part of an internship program.
