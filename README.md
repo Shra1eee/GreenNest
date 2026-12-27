@@ -83,7 +83,7 @@ None needed. The app runs fully in the browser, and its sample data lives in `sr
 | ![home.page.png](https://github.com/Shra1eee/GreenNest/blob/d072ef3a4b622d3774f630558a07ac4f554ed594/home.png) |
 Shop               |
 | -----------------|
-| ![shop.png](docs/shop.png) |
+| ![shop.png](https://github.com/Shra1eee/GreenNest/blob/e48ba28f1b6068be1ca301f2410ed9414d64704e/shop.png) |
 
 | Cart               | 
 | ------------------ | 
@@ -134,7 +134,7 @@ For big changes, open an issue first.
 
 ## License
 
-This project is created for educational purposes only as part of an internship program at Unified Mentor.
+This project is created for educational purposes only as part of an internship program.
 
 ## Author
 
