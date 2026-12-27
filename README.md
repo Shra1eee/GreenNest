@@ -81,12 +81,16 @@ None needed. The app runs fully in the browser, and its sample data lives in `sr
 | Home               | Shop               |
 | ------------------ | ------------------ |
 | ![home.page.png](https://github.com/Shra1eee/GreenNest/blob/d072ef3a4b622d3774f630558a07ac4f554ed594/home.png) |
-  ![shop.png](docs/shop.png) |
+Shop               |
+| -----------------|
+| ![shop.png](docs/shop.png) |
 
-| Cart               | Dark mode               |
-| ------------------ | ----------------------- |
+| Cart               | 
+| ------------------ | 
 | ![cart.png](https://github.com/Shra1eee/GreenNest/blob/8b66482534ab922e18e0055d506bb09b222bd35c/cart.png) | 
-  ![dark.mode.png](https://github.com/Shra1eee/GreenNest/blob/fb22c928beb46528bed296c2ac7c8011caf163d3/DarkModeSection.png) |
+Dark mode            |
+| -----------------  | 
+| ![dark.mode.png](https://github.com/Shra1eee/GreenNest/blob/fb22c928beb46528bed296c2ac7c8011caf163d3/DarkModeSection.png) |
 
 ## Folder Structure
 
